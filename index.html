@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>BMW Lab 7 (High Load)</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Стилі суто для анімації (можна теж винести в style.css, але хай тут будуть для наочності) */
+        .btn-play {
+            padding: 15px 30px; font-size: 20px; font-weight: bold;
+            background: #28a745; color: white; border: none; cursor: pointer;
+            margin-top: 20px; border-radius: 5px;
+        }
+        #workArea {
+            width: 100%; height: 100%; display: none;
+            flex-direction: column; background: #fff; position: relative;
+        }
+        #controls {
+            height: 50px; background: #eee; border-bottom: 2px solid #ccc;
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 0 10px; font-size: 14px;
+        }
+        #anim {
+            flex: 1; border: 5px solid orange; margin: 5px;
+            background-image: url('images/texture.png');
+            position: relative; overflow: hidden;
+        }
+        .square { position: absolute; }
+        #sqRed { width: 10px; height: 10px; background: red; top: 50%; left: 0; }
+        #sqGreen { width: 20px; height: 20px; background: green; top: 0; left: 50%; }
+        #resultsTable { width: 100%; font-size: 12px; border-collapse: collapse; margin-top: 10px; }
+        #resultsTable th, #resultsTable td { border: 1px solid #ccc; padding: 2px; }
+        .col-server { color: blue; }
+        .col-local { color: green; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header" id="block1">BMW — High Load Test</div>
+
+        <div class="main">
+            <div class="left-content">
+                <div class="row">
+                    <div class="sidebar" id="block3" style="min-height: 400px; padding: 0;">
+                        <div id="block3Content" style="padding: 20px;">
+                            <h3>Меню</h3>
+                            <ul><li><a href="#">Головна</a></li><li><a href="#">Моделі</a></li></ul>
+                        </div>
+
+                        <div id="workArea">
+                            <div id="controls">
+                                <span id="msgBox">Готово до запуску...</span>
+                                <div>
+                                    <button id="btnStart" onclick="startAnim()">START</button>
+                                    <button id="btnStop" onclick="stopAnim()" style="display:none;">STOP</button>
+                                    <button id="btnReload" onclick="reloadAnim()" style="display:none;">RELOAD</button>
+                                    <button onclick="closeWork()">CLOSE X</button>
+                                </div>
+                            </div>
+                            <div id="anim">
+                                <div id="sqRed" class="square"></div>
+                                <div id="sqGreen" class="square"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="content" id="block2">
+                        <h2>Лабораторна №7</h2>
+                        <p>Тестування навантаження на сервер.</p>
+                    </div>
+                </div>
+                <div class="facts" id="block5">Факти про BMW ✈️</div>
+            </div>
+
+            <div class="gallery" id="block4">
+                Галерея<br>
+                <img src="images/bmwlogo.png" alt="logo" width="80"><br>
+                <button class="btn-play" onclick="openWork()">PLAY ▶</button>
+                <div id="logOutput" style="max-height: 300px; overflow-y: auto; text-align: left;"></div>
+            </div>
+        </div>
+        <div class="footer" id="block6">The Ultimate Driving Machine</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

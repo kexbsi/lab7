@@ -1,0 +1,27 @@
+19|23:06:07.609|Work Opened
+20|23:06:09.746|Reload clicked
+21|23:06:10.489|Start button clicked
+22|23:06:12.100|Red hit wall Y
+23|23:06:12.114|Green hit wall X
+24|23:06:12.714|Red hit wall X
+25|23:06:12.835|Green hit wall Y
+26|23:06:13.806|Stop button clicked
+27|23:06:13.806|COLLISION! Animation stopped.
+28|23:06:16.545|Reload clicked
+29|23:06:17.159|Start button clicked
+30|23:06:17.185|Red hit wall X
+31|23:06:17.185|Green hit wall Y
+32|23:06:18.761|Red hit wall Y
+33|23:06:18.782|Green hit wall X
+34|23:06:19.383|Red hit wall X
+35|23:06:19.505|Green hit wall Y
+36|23:06:21.569|Red hit wall X
+37|23:06:21.801|Green hit wall Y
+38|23:06:21.925|Red hit wall Y
+39|23:06:21.984|Green hit wall X
+40|23:06:23.747|Red hit wall X
+41|23:06:24.101|Green hit wall Y
+42|23:06:25.084|Red hit wall Y
+43|23:06:25.187|Green hit wall X
+44|23:06:25.849|Stop button clicked
+45|23:06:28.307|Work Closed
